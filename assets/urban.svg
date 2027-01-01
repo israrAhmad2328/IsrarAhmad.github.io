@@ -1,0 +1,7 @@
+<svg viewBox="0 0 720 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LEVIR-CD change detection scores, 92.28 percent mean intersection over union and 92.50 percent F1">
+<rect width="720" height="440" fill="#F2F7FF"/><g fill="#0A2857" font-family="Arial,sans-serif"><text x="50" y="64" font-size="18" letter-spacing="2">LEVIR-CD / CHANGE DETECTION</text>
+<g fill="#d9e6f9"><rect x="50" y="165" width="620" height="22" rx="6"/><rect x="50" y="286" width="620" height="22" rx="6"/></g>
+<rect x="50" y="165" width="572.14" height="22" rx="6" fill="#0F418C"/><rect x="50" y="286" width="573.5" height="22" rx="6" fill="#6698E3"/>
+<g font-size="24"><text x="50" y="142">Mean intersection over union</text><text x="50" y="263">F1 score</text></g>
+<g font-size="32" text-anchor="end" font-weight="bold"><text x="670" y="142">92.28%</text><text x="670" y="263">92.50%</text></g>
+<text x="50" y="370" font-size="17">Ahmad, Shang, Pathan et al. / Scientific Reports (2025)</text></g></svg>

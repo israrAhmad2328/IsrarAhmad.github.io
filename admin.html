@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'self' blob:; img-src 'self' data:; script-src 'self'; style-src 'self'">
+<title>Portfolio editor | Israr Ahmad</title><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="editor.css">
+<script defer src="profile.js"></script><script defer src="build.js"></script><script defer src="pdf.js"></script><script defer src="publish.js"></script><script defer src="admin.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="index.html"><img width="30" alt="" src="assets/mark.svg">Portfolio editor</a><button id="preview">Preview</button><button id="pdf">Check PDF</button><button id="save" class="btn dark">Publish</button></div></header>
+<main class="wrap"><aside id="sections"></aside><div><div id="counts"></div><article id="content"></article>
+<details class="more"><summary>Backup and manual publishing</summary><p>Save a JSON backup before a major change. Import it here to restore the draft. For a manual release, download the three site files below and upload them together to the repository root. Keep your backup private.</p>
+<div class="links"><button id="backup">Save backup</button><label>Restore JSON <input type="file" id="import" accept=".json"></label></div>
+<div class="links"><button id="source">profile.js</button><button id="html">index.html</button><button id="manual">Israr-Ahmad-CV.pdf</button></div></details>
+<p id="message" role="status"></p></div></main>
+<dialog id="review"><div class="bar"><strong>Layout preview</strong><button id="closePreview">Close ×</button></div><iframe title="Portfolio preview" sandbox="allow-same-origin"></iframe></dialog>
+<dialog id="auth"><h3>Publish to GitHub Pages</h3><p>This creates one public commit in <strong>israrAhmad2328/israrahmad2328.github.io</strong> on <strong>main</strong>. Check the titles, manuscript statuses and PDF before publishing.</p>
+<label>Fine-grained GitHub token<input id="token" type="password" autocomplete="off" spellcheck="false"></label><p>Use a short-lived token with Contents read and write for this repository only. The editor sends it only to api.github.com and never saves it. Never paste it into the public fields.</p>
+<div class="actions"><button id="cancel">Cancel</button><button class="btn" id="confirm">Publish changes</button></div><div id="progress" role="status"></div></dialog>
+</body></html>
